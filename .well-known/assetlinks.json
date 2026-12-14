@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.mundoaberto.twa",
+        "sha256_cert_fingerprints": ["E8:90:C0:8F:46:3C:A4:32:5A:81:FE:7B:57:80:73:27:76:18:DD:50:46:DA:97:36:61:02:AB:5A:04:29:09:EA"]
+      }
+    }]
